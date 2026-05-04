@@ -1,4 +1,4 @@
-# thefiddlehead
+<h1>The Fiddlehead Collective</h1>
 <h2>Welcome to The Fiddlehead Collective—where we celebrate the slow, intentional beauty of small-scale living. 🌿
 </h2>
 <p>Born from a love for the land and the simple joy of a handmade life, our tiny homestead is a place to reconnect with nature's seasons. 
