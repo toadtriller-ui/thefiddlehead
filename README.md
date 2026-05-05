@@ -15,3 +15,27 @@ From the rhythmic sound of windfall apples to the vibrant beds of our cutting ga
   </ul>
   <p>Whether you're here for a jar of sweetness, a wreath of blooms, or a bit of inspiration for your own craft, welcome</p>
 </section>
+
+## Website
+
+This repository includes a static multi-page website for The Fiddlehead Collective.
+
+### Viewing the Website
+
+To view the website locally:
+
+1. Open `index.html` in your web browser.
+2. Alternatively, use a local server extension in VS Code (like Live Server) to serve the files.
+
+The website includes the following pages:
+- Home (index.html)
+- Hyla Preserves
+- Cambiology
+- The Bakery
+- Stimulating Stitches
+
+### Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
